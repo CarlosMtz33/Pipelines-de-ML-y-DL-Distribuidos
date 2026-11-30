@@ -32,5 +32,5 @@ def atomic_write_json(path: str, obj) -> None:
 
 
 def read_data_version(data_dir: str) -> str:
-    with open(os.path.join(data_dir, "VERSION")) as f:
+    with open(os.path.join(data_dir, "VERSION"), encoding="utf-8") as f:
         return f.read().strip()

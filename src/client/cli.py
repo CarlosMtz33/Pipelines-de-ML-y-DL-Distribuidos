@@ -149,7 +149,7 @@ def main():
             if a.wait:
                 print_request(wait_requests(s, [rep.request_id])[0])
         elif a.cmd == "batch":
-            with open(a.file) as f:
+            with open(a.file, encoding="utf-8") as f:
                 spec = json.load(f)
             reps = submit_batch(s, spec)
             for model, rep in reps:
@@ -179,7 +179,7 @@ def main():
             os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, blob.filename), "wb") as f:
                 f.write(blob.data)
-            with open(os.path.join(d, "metrics.json"), "w") as f:
+            with open(os.path.join(d, "metrics.json"), "w", encoding="utf-8") as f:
                 f.write(blob.metrics_json)
             print(f"Guardado en {d}/")
     except grpc.RpcError as e:

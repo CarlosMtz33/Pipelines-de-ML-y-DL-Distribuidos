@@ -1,0 +1,2792 @@
+{
+  "stamp": "20261129-135048",
+  "grid": "grids/referencia.json",
+  "mode": "local",
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-06
+  },
+  "baseline": {
+    "mean": 1694.2653926213582,
+    "std": 41.11920713212865,
+    "min": 1666.6114597320557,
+    "max": 1741.5174124240875,
+    "runs": [
+      1741.5174124240875,
+      1674.6673057079315,
+      1666.6114597320557
+    ]
+  },
+  "reference_jobs": {
+    "00793d3cbbdabd03": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.0005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "00793d3cbbdabd03",
+      "metrics": {
+        "final_train_loss": 0.15435322423821216,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 60.45786461157195,
+        "test_mse": 24817.922210062745,
+        "test_r2": -0.1552030778617397,
+        "test_rmse": 157.5370502772689,
+        "train_mae": 53.37142649312157,
+        "train_mse": 33118.40547751567,
+        "train_r2": 0.8466393354034519,
+        "train_rmse": 181.9846297837146,
+        "val_mae": 50.46392345274638,
+        "val_mse": 11078.130605815513,
+        "val_r2": 0.6286845858644783,
+        "val_rmse": 105.25269880537749
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.1567509174346924
+    },
+    "07fde6b9c61cca69": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          32
+        ],
+        "lr": 0.0005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "07fde6b9c61cca69",
+      "metrics": {
+        "final_train_loss": 0.6524053265373253,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 66.08907293364827,
+        "test_mse": 20050.668892168786,
+        "test_r2": 0.06669888714420857,
+        "test_rmse": 141.60038450572367,
+        "train_mae": 77.98796677170941,
+        "train_mse": 140057.32574570348,
+        "train_r2": 0.3514396527164101,
+        "train_rmse": 374.24233558712126,
+        "val_mae": 63.40662197980905,
+        "val_mse": 20437.639903056788,
+        "val_r2": 0.3149737085991372,
+        "val_rmse": 142.9602738632547
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.200592517852783
+    },
+    "0883d8624bcaf28f": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          32
+        ],
+        "lr": 0.005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "0883d8624bcaf28f",
+      "metrics": {
+        "final_train_loss": 0.2563229748915249,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 95.76932397377331,
+        "test_mse": 84388.37565790061,
+        "test_r2": -2.928036782073266,
+        "test_rmse": 290.49677391995357,
+        "train_mae": 81.73918486734088,
+        "train_mse": 55929.26254597737,
+        "train_r2": 0.7410096062665474,
+        "train_rmse": 236.49368394521105,
+        "val_mae": 79.59833056805239,
+        "val_mse": 19839.664778285285,
+        "val_r2": 0.3350165650157887,
+        "val_rmse": 140.85334493112077
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 0.8258805274963379
+    },
+    "0bb79fbd85c82d10": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          32
+        ],
+        "lr": 0.005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "0bb79fbd85c82d10",
+      "metrics": {
+        "final_train_loss": 0.15174899958015947,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 88.43506673934844,
+        "test_mse": 95436.66887081959,
+        "test_r2": -3.4423031342946473,
+        "test_rmse": 308.92825845302593,
+        "train_mae": 71.68499277296567,
+        "train_mse": 37389.09380065913,
+        "train_r2": 0.8268631538488582,
+        "train_rmse": 193.362596695067,
+        "val_mae": 63.02047371495179,
+        "val_mse": 11960.68500013448,
+        "val_r2": 0.599103236620262,
+        "val_rmse": 109.36491667867936
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.5078315734863281
+    },
+    "190c9a481000522d": {
+      "config": {
+        "alpha": 0.1,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "ridge"
+      },
+      "job_id": "190c9a481000522d",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 98.51715033140879,
+        "test_mse": 25757.127234306714,
+        "test_r2": -0.19892037722171274,
+        "test_rmse": 160.49027146312238,
+        "train_mae": 125.11197446822132,
+        "train_mse": 185533.53493936907,
+        "train_r2": 0.1408539809512921,
+        "train_rmse": 430.7360385890285,
+        "val_mae": 98.26428602205364,
+        "val_mse": 35093.97158476648,
+        "val_r2": -0.17627540749674386,
+        "val_rmse": 187.33385061105875
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.030066251754760742
+    },
+    "1e730a44910b45d9": {
+      "config": {
+        "alpha": 0.01,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "ridge"
+      },
+      "job_id": "1e730a44910b45d9",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 98.51828416869378,
+        "test_mse": 25758.05946594807,
+        "test_r2": -0.1989637699301059,
+        "test_rmse": 160.49317576130167,
+        "train_mae": 125.11269018197508,
+        "train_mse": 185533.53487326266,
+        "train_r2": 0.14085398125740944,
+        "train_rmse": 430.73603851229194,
+        "val_mae": 98.2656287145191,
+        "val_mse": 35094.804514649615,
+        "val_r2": -0.1763033255377482,
+        "val_rmse": 187.33607371419316
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.04538893699645996
+    },
+    "1f3c61466e7d8816": {
+      "config": {
+        "alpha": 1.0,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "lasso"
+      },
+      "job_id": "1f3c61466e7d8816",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 97.56471793224446,
+        "test_mse": 24539.921090662,
+        "test_r2": -0.14226292332090007,
+        "test_rmse": 156.65222976600748,
+        "train_mae": 124.20096850105197,
+        "train_mse": 185636.94999193205,
+        "train_r2": 0.14037509916451285,
+        "train_rmse": 430.85606644438934,
+        "val_mae": 96.56285711818651,
+        "val_mse": 33981.87065103343,
+        "val_r2": -0.13900014568020502,
+        "val_rmse": 184.3417224912294
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.03233480453491211
+    },
+    "22860488a79464cc": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.0005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "22860488a79464cc",
+      "metrics": {
+        "final_train_loss": 0.35243153905459174,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 66.96311360424303,
+        "test_mse": 27665.12341201884,
+        "test_r2": -0.2877321253763503,
+        "test_rmse": 166.3283602156254,
+        "train_mae": 64.63881342498982,
+        "train_mse": 74348.57014662902,
+        "train_r2": 0.6557157277021955,
+        "train_rmse": 272.6693421465439,
+        "val_mae": 55.50723247145215,
+        "val_mse": 14149.773498162427,
+        "val_r2": 0.5257296385695358,
+        "val_rmse": 118.9528204716577
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.0977380275726318
+    },
+    "2617c845fb6c57a7": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 16,
+        "img_size": 32,
+        "lr": 0.003,
+        "weight_decay": 0.0
+      },
+      "job_id": "2617c845fb6c57a7",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 4.9058703550879126e-05,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7851581508515815,
+        "test_balanced_acc": 0.3798974563980056,
+        "test_confusion": [
+          [
+            9,
+            149,
+            6,
+            95,
+            0
+          ],
+          [
+            14,
+            2319,
+            76,
+            147,
+            10
+          ],
+          [
+            0,
+            30,
+            8,
+            3,
+            0
+          ],
+          [
+            21,
+            248,
+            19,
+            890,
+            14
+          ],
+          [
+            0,
+            22,
+            4,
+            25,
+            1
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0347,
+            0.5753,
+            0.0232,
+            0.3668,
+            0.0
+          ],
+          [
+            0.0055,
+            0.9037,
+            0.0296,
+            0.0573,
+            0.0039
+          ],
+          [
+            0.0,
+            0.7317,
+            0.1951,
+            0.0732,
+            0.0
+          ],
+          [
+            0.0176,
+            0.2081,
+            0.0159,
+            0.7466,
+            0.0117
+          ],
+          [
+            0.0,
+            0.4231,
+            0.0769,
+            0.4808,
+            0.0192
+          ]
+        ],
+        "train_acc": 1.0,
+        "val_acc": 0.6941422594142259,
+        "val_balanced_acc": 0.3955134964860045,
+        "val_confusion": [
+          [
+            8,
+            16,
+            1,
+            15,
+            0
+          ],
+          [
+            26,
+            845,
+            31,
+            134,
+            5
+          ],
+          [
+            5,
+            30,
+            20,
+            21,
+            0
+          ],
+          [
+            81,
+            206,
+            48,
+            784,
+            44
+          ],
+          [
+            1,
+            36,
+            5,
+            26,
+            2
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.2,
+            0.4,
+            0.025,
+            0.375,
+            0.0
+          ],
+          [
+            0.025,
+            0.8117,
+            0.0298,
+            0.1287,
+            0.0048
+          ],
+          [
+            0.0658,
+            0.3947,
+            0.2632,
+            0.2763,
+            0.0
+          ],
+          [
+            0.0696,
+            0.1771,
+            0.0413,
+            0.6741,
+            0.0378
+          ],
+          [
+            0.0143,
+            0.5143,
+            0.0714,
+            0.3714,
+            0.0286
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 92.3170599937439
+    },
+    "2bfa84fb9e8eef64": {
+      "config": {
+        "alpha": 0.1,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "lasso"
+      },
+      "job_id": "2bfa84fb9e8eef64",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 98.35210268168751,
+        "test_mse": 25503.089333745233,
+        "test_r2": -0.1870956417689127,
+        "test_rmse": 159.69686701292932,
+        "train_mae": 124.99911105581337,
+        "train_mse": 185534.71018455806,
+        "train_r2": 0.14084853876950065,
+        "train_rmse": 430.7374028158665,
+        "val_mae": 98.10565291273642,
+        "val_mse": 34978.273355320074,
+        "val_r2": -0.17239744852421768,
+        "val_rmse": 187.02479342408074
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.04130911827087402
+    },
+    "2d253d4af6963b3c": {
+      "config": {
+        "alpha": 10.0,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "ridge"
+      },
+      "job_id": "2d253d4af6963b3c",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 98.39374889414539,
+        "test_mse": 25657.638138063772,
+        "test_r2": -0.19428944521939862,
+        "test_rmse": 160.18001791129808,
+        "train_mae": 125.03550372515878,
+        "train_mse": 185534.17803935334,
+        "train_r2": 0.14085100296247977,
+        "train_rmse": 430.73678510124176,
+        "val_mae": 98.11785094655573,
+        "val_mse": 35003.84560733731,
+        "val_r2": -0.17325457611063322,
+        "val_rmse": 187.09314687432382
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.026089191436767578
+    },
+    "3942bf33fbb882cc": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.001,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "3942bf33fbb882cc",
+      "metrics": {
+        "final_train_loss": 0.16431713560121242,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 62.78920290895189,
+        "test_mse": 37398.13953849623,
+        "test_r2": -0.7407761026689283,
+        "test_rmse": 193.38598588960946,
+        "train_mae": 52.040527516515034,
+        "train_mse": 34436.27452201956,
+        "train_r2": 0.8405367084924569,
+        "train_rmse": 185.57013370157267,
+        "val_mae": 42.981943476092624,
+        "val_mse": 11587.032614545984,
+        "val_r2": 0.6116272711558978,
+        "val_rmse": 107.64307973365489
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.0632469654083252
+    },
+    "3c7eb35b3b2f7998": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 8,
+        "img_size": 32,
+        "lr": 0.001,
+        "weight_decay": 0.0
+      },
+      "job_id": "3c7eb35b3b2f7998",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 0.00408325735436029,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7819951338199513,
+        "test_balanced_acc": 0.4405481733906555,
+        "test_confusion": [
+          [
+            2,
+            180,
+            8,
+            69,
+            0
+          ],
+          [
+            11,
+            2336,
+            44,
+            160,
+            15
+          ],
+          [
+            0,
+            18,
+            21,
+            2,
+            0
+          ],
+          [
+            32,
+            245,
+            28,
+            852,
+            35
+          ],
+          [
+            0,
+            28,
+            2,
+            19,
+            3
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0077,
+            0.695,
+            0.0309,
+            0.2664,
+            0.0
+          ],
+          [
+            0.0043,
+            0.9104,
+            0.0171,
+            0.0624,
+            0.0058
+          ],
+          [
+            0.0,
+            0.439,
+            0.5122,
+            0.0488,
+            0.0
+          ],
+          [
+            0.0268,
+            0.2055,
+            0.0235,
+            0.7148,
+            0.0294
+          ],
+          [
+            0.0,
+            0.5385,
+            0.0385,
+            0.3654,
+            0.0577
+          ]
+        ],
+        "train_acc": 0.9986844028650782,
+        "val_acc": 0.698744769874477,
+        "val_balanced_acc": 0.4030576583941411,
+        "val_confusion": [
+          [
+            8,
+            17,
+            1,
+            11,
+            3
+          ],
+          [
+            28,
+            859,
+            28,
+            110,
+            16
+          ],
+          [
+            6,
+            22,
+            20,
+            27,
+            1
+          ],
+          [
+            79,
+            207,
+            56,
+            779,
+            42
+          ],
+          [
+            4,
+            31,
+            4,
+            27,
+            4
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.2,
+            0.425,
+            0.025,
+            0.275,
+            0.075
+          ],
+          [
+            0.0269,
+            0.8252,
+            0.0269,
+            0.1057,
+            0.0154
+          ],
+          [
+            0.0789,
+            0.2895,
+            0.2632,
+            0.3553,
+            0.0132
+          ],
+          [
+            0.0679,
+            0.178,
+            0.0482,
+            0.6698,
+            0.0361
+          ],
+          [
+            0.0571,
+            0.4429,
+            0.0571,
+            0.3857,
+            0.0571
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 85.81238961219788
+    },
+    "3ea99f4271e4eee6": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 8,
+        "img_size": 64,
+        "lr": 0.003,
+        "weight_decay": 0.0
+      },
+      "job_id": "3ea99f4271e4eee6",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 1.719881732736523e-05,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7861313868613139,
+        "test_balanced_acc": 0.35711552758120846,
+        "test_confusion": [
+          [
+            1,
+            136,
+            8,
+            113,
+            1
+          ],
+          [
+            5,
+            2328,
+            48,
+            169,
+            16
+          ],
+          [
+            0,
+            34,
+            5,
+            2,
+            0
+          ],
+          [
+            14,
+            246,
+            18,
+            897,
+            17
+          ],
+          [
+            0,
+            28,
+            5,
+            19,
+            0
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0039,
+            0.5251,
+            0.0309,
+            0.4363,
+            0.0039
+          ],
+          [
+            0.0019,
+            0.9072,
+            0.0187,
+            0.0659,
+            0.0062
+          ],
+          [
+            0.0,
+            0.8293,
+            0.122,
+            0.0488,
+            0.0
+          ],
+          [
+            0.0117,
+            0.2064,
+            0.0151,
+            0.7525,
+            0.0143
+          ],
+          [
+            0.0,
+            0.5385,
+            0.0962,
+            0.3654,
+            0.0
+          ]
+        ],
+        "train_acc": 1.0,
+        "val_acc": 0.7305439330543934,
+        "val_balanced_acc": 0.37844562168751333,
+        "val_confusion": [
+          [
+            0,
+            19,
+            1,
+            20,
+            0
+          ],
+          [
+            14,
+            861,
+            20,
+            140,
+            6
+          ],
+          [
+            5,
+            31,
+            16,
+            24,
+            0
+          ],
+          [
+            60,
+            171,
+            28,
+            861,
+            43
+          ],
+          [
+            2,
+            26,
+            2,
+            32,
+            8
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.0,
+            0.475,
+            0.025,
+            0.5,
+            0.0
+          ],
+          [
+            0.0134,
+            0.8271,
+            0.0192,
+            0.1345,
+            0.0058
+          ],
+          [
+            0.0658,
+            0.4079,
+            0.2105,
+            0.3158,
+            0.0
+          ],
+          [
+            0.0516,
+            0.147,
+            0.0241,
+            0.7403,
+            0.037
+          ],
+          [
+            0.0286,
+            0.3714,
+            0.0286,
+            0.4571,
+            0.1143
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 237.37158751487732
+    },
+    "45fdfcc9522aabc8": {
+      "config": {
+        "alpha": 10.0,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "lasso"
+      },
+      "job_id": "45fdfcc9522aabc8",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 90.62251826894527,
+        "test_mse": 21788.17987852342,
+        "test_r2": -0.01417726446374612,
+        "test_rmse": 147.60819719285044,
+        "train_mae": 118.65695208329545,
+        "train_mse": 188526.83000798617,
+        "train_r2": 0.1269929959661199,
+        "train_rmse": 434.1967641611187,
+        "val_mae": 84.08018657027088,
+        "val_mse": 29879.540054640656,
+        "val_r2": -0.0014987351515403091,
+        "val_rmse": 172.85699307416132
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.028617382049560547
+    },
+    "489219135ae2c330": {
+      "config": {
+        "alpha": 0.01,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "lasso"
+      },
+      "job_id": "489219135ae2c330",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 98.4240697386274,
+        "test_mse": 25622.642178738442,
+        "test_r2": -0.1926604837139525,
+        "test_rmse": 160.07074117007906,
+        "train_mae": 125.10112538685912,
+        "train_mse": 185533.54662596827,
+        "train_r2": 0.14085392683441678,
+        "train_rmse": 430.73605215487623,
+        "val_mae": 98.24960670564404,
+        "val_mse": 35083.15280420252,
+        "val_r2": -0.1759127849452966,
+        "val_rmse": 187.30497271616287
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.16606640815734863
+    },
+    "4d31932c4da6aa4a": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.001,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "4d31932c4da6aa4a",
+      "metrics": {
+        "final_train_loss": 0.05625197446707699,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 58.73749048332373,
+        "test_mse": 21190.650032825735,
+        "test_r2": 0.013636035578927896,
+        "test_rmse": 145.57008632554195,
+        "train_mae": 45.589460460775,
+        "train_mse": 17150.47342687253,
+        "train_r2": 0.9205816836599734,
+        "train_rmse": 130.9598160768124,
+        "val_mae": 44.82940864658361,
+        "val_mse": 9149.731412916177,
+        "val_r2": 0.6933204319659978,
+        "val_rmse": 95.6542284110649
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.131834030151367
+    },
+    "521bec0e86c2bc0e": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          128,
+          64,
+          32
+        ],
+        "lr": 0.0005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "521bec0e86c2bc0e",
+      "metrics": {
+        "final_train_loss": 0.08786694924224348,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 19.79654102649282,
+        "test_mse": 4985.289966493414,
+        "test_r2": 0.7679490545348164,
+        "test_rmse": 70.6065858577896,
+        "train_mae": 22.589152106409923,
+        "train_mse": 11521.378264020548,
+        "train_r2": 0.9466482095933636,
+        "train_rmse": 107.33768333637795,
+        "val_mae": 17.224385649157426,
+        "val_mse": 4892.79176847014,
+        "val_r2": 0.8360040094820113,
+        "val_rmse": 69.94849368263866
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.4695301055908203
+    },
+    "5d81ffc511490c2b": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 8,
+        "img_size": 64,
+        "lr": 0.001,
+        "weight_decay": 0.0
+      },
+      "job_id": "5d81ffc511490c2b",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 0.00169622178959387,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7878345498783454,
+        "test_balanced_acc": 0.40016782351071667,
+        "test_confusion": [
+          [
+            0,
+            142,
+            7,
+            105,
+            5
+          ],
+          [
+            2,
+            2327,
+            60,
+            159,
+            18
+          ],
+          [
+            0,
+            23,
+            14,
+            3,
+            1
+          ],
+          [
+            15,
+            224,
+            20,
+            897,
+            36
+          ],
+          [
+            0,
+            23,
+            2,
+            27,
+            0
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0,
+            0.5483,
+            0.027,
+            0.4054,
+            0.0193
+          ],
+          [
+            0.0008,
+            0.9069,
+            0.0234,
+            0.062,
+            0.007
+          ],
+          [
+            0.0,
+            0.561,
+            0.3415,
+            0.0732,
+            0.0244
+          ],
+          [
+            0.0126,
+            0.1879,
+            0.0168,
+            0.7525,
+            0.0302
+          ],
+          [
+            0.0,
+            0.4423,
+            0.0385,
+            0.5192,
+            0.0
+          ]
+        ],
+        "train_acc": 0.9994152901622569,
+        "val_acc": 0.7192468619246862,
+        "val_balanced_acc": 0.38989865647141486,
+        "val_confusion": [
+          [
+            2,
+            19,
+            0,
+            17,
+            2
+          ],
+          [
+            16,
+            848,
+            31,
+            133,
+            13
+          ],
+          [
+            3,
+            29,
+            22,
+            22,
+            0
+          ],
+          [
+            67,
+            196,
+            32,
+            842,
+            26
+          ],
+          [
+            2,
+            37,
+            3,
+            23,
+            5
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.05,
+            0.475,
+            0.0,
+            0.425,
+            0.05
+          ],
+          [
+            0.0154,
+            0.8146,
+            0.0298,
+            0.1278,
+            0.0125
+          ],
+          [
+            0.0395,
+            0.3816,
+            0.2895,
+            0.2895,
+            0.0
+          ],
+          [
+            0.0576,
+            0.1685,
+            0.0275,
+            0.724,
+            0.0224
+          ],
+          [
+            0.0286,
+            0.5286,
+            0.0429,
+            0.3286,
+            0.0714
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 245.29123187065125
+    },
+    "6372e2ce8f700f9c": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "6372e2ce8f700f9c",
+      "metrics": {
+        "final_train_loss": 0.08078629155533451,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 37.32463591871846,
+        "test_mse": 52665.17777504905,
+        "test_r2": -1.4514129324333367,
+        "test_rmse": 229.48894913491816,
+        "train_mae": 26.42310490148011,
+        "train_mse": 17762.91651351754,
+        "train_r2": 0.917745657062642,
+        "train_rmse": 133.27759194072175,
+        "val_mae": 22.621430762497067,
+        "val_mse": 7189.4974804053245,
+        "val_r2": 0.7590233109400615,
+        "val_rmse": 84.79090446743285
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.0050806999206543
+    },
+    "642425b96135c28f": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 16,
+        "img_size": 64,
+        "lr": 0.003,
+        "weight_decay": 0.0
+      },
+      "job_id": "642425b96135c28f",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 1.9693979165996544e-05,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7445255474452555,
+        "test_balanced_acc": 0.35773590153771023,
+        "test_confusion": [
+          [
+            1,
+            148,
+            5,
+            104,
+            1
+          ],
+          [
+            6,
+            2177,
+            52,
+            292,
+            39
+          ],
+          [
+            0,
+            32,
+            6,
+            3,
+            0
+          ],
+          [
+            15,
+            254,
+            19,
+            873,
+            31
+          ],
+          [
+            0,
+            23,
+            4,
+            22,
+            3
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0039,
+            0.5714,
+            0.0193,
+            0.4015,
+            0.0039
+          ],
+          [
+            0.0023,
+            0.8484,
+            0.0203,
+            0.1138,
+            0.0152
+          ],
+          [
+            0.0,
+            0.7805,
+            0.1463,
+            0.0732,
+            0.0
+          ],
+          [
+            0.0126,
+            0.2131,
+            0.0159,
+            0.7324,
+            0.026
+          ],
+          [
+            0.0,
+            0.4423,
+            0.0769,
+            0.4231,
+            0.0577
+          ]
+        ],
+        "train_acc": 1.0,
+        "val_acc": 0.697907949790795,
+        "val_balanced_acc": 0.35506273945697175,
+        "val_confusion": [
+          [
+            3,
+            21,
+            1,
+            15,
+            0
+          ],
+          [
+            13,
+            802,
+            27,
+            191,
+            8
+          ],
+          [
+            0,
+            35,
+            12,
+            29,
+            0
+          ],
+          [
+            38,
+            226,
+            17,
+            848,
+            34
+          ],
+          [
+            1,
+            29,
+            2,
+            35,
+            3
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.075,
+            0.525,
+            0.025,
+            0.375,
+            0.0
+          ],
+          [
+            0.0125,
+            0.7704,
+            0.0259,
+            0.1835,
+            0.0077
+          ],
+          [
+            0.0,
+            0.4605,
+            0.1579,
+            0.3816,
+            0.0
+          ],
+          [
+            0.0327,
+            0.1943,
+            0.0146,
+            0.7291,
+            0.0292
+          ],
+          [
+            0.0143,
+            0.4143,
+            0.0286,
+            0.5,
+            0.0429
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 423.43974685668945
+    },
+    "6ec3a6158a452596": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 16,
+        "img_size": 64,
+        "lr": 0.001,
+        "weight_decay": 0.0
+      },
+      "job_id": "6ec3a6158a452596",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 8.14975718220217e-05,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7873479318734793,
+        "test_balanced_acc": 0.40967750984496015,
+        "test_confusion": [
+          [
+            1,
+            152,
+            8,
+            97,
+            1
+          ],
+          [
+            7,
+            2329,
+            59,
+            160,
+            11
+          ],
+          [
+            0,
+            22,
+            16,
+            1,
+            2
+          ],
+          [
+            25,
+            232,
+            24,
+            890,
+            21
+          ],
+          [
+            0,
+            25,
+            3,
+            24,
+            0
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0039,
+            0.5869,
+            0.0309,
+            0.3745,
+            0.0039
+          ],
+          [
+            0.0027,
+            0.9076,
+            0.023,
+            0.0624,
+            0.0043
+          ],
+          [
+            0.0,
+            0.5366,
+            0.3902,
+            0.0244,
+            0.0488
+          ],
+          [
+            0.021,
+            0.1946,
+            0.0201,
+            0.7466,
+            0.0176
+          ],
+          [
+            0.0,
+            0.4808,
+            0.0577,
+            0.4615,
+            0.0
+          ]
+        ],
+        "train_acc": 1.0,
+        "val_acc": 0.7238493723849372,
+        "val_balanced_acc": 0.3836867919002708,
+        "val_confusion": [
+          [
+            5,
+            19,
+            0,
+            15,
+            1
+          ],
+          [
+            33,
+            848,
+            23,
+            130,
+            7
+          ],
+          [
+            1,
+            38,
+            15,
+            22,
+            0
+          ],
+          [
+            67,
+            176,
+            46,
+            859,
+            15
+          ],
+          [
+            8,
+            31,
+            3,
+            25,
+            3
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.125,
+            0.475,
+            0.0,
+            0.375,
+            0.025
+          ],
+          [
+            0.0317,
+            0.8146,
+            0.0221,
+            0.1249,
+            0.0067
+          ],
+          [
+            0.0132,
+            0.5,
+            0.1974,
+            0.2895,
+            0.0
+          ],
+          [
+            0.0576,
+            0.1513,
+            0.0396,
+            0.7386,
+            0.0129
+          ],
+          [
+            0.1143,
+            0.4429,
+            0.0429,
+            0.3571,
+            0.0429
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 435.5539493560791
+    },
+    "75c7be61e61ca7e6": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          32
+        ],
+        "lr": 0.001,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "75c7be61e61ca7e6",
+      "metrics": {
+        "final_train_loss": 0.5488030078398994,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 72.83781898025254,
+        "test_mse": 23605.046313633324,
+        "test_r2": -0.09874718454559872,
+        "test_rmse": 153.63933843138392,
+        "train_mae": 80.27585319163411,
+        "train_mse": 116992.6311670189,
+        "train_r2": 0.458244821573495,
+        "train_rmse": 342.0418558700366,
+        "val_mae": 64.50795383081251,
+        "val_mse": 17853.722361335123,
+        "val_r2": 0.40158113779777427,
+        "val_rmse": 133.6178220198755
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 0.7583150863647461
+    },
+    "80ab65238914ffe4": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          128,
+          64,
+          32
+        ],
+        "lr": 0.001,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "80ab65238914ffe4",
+      "metrics": {
+        "final_train_loss": 0.035771309814260084,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 19.691946947922677,
+        "test_mse": 6137.458445630775,
+        "test_r2": 0.7143189173279596,
+        "test_rmse": 78.34193286887154,
+        "train_mae": 16.85868905814647,
+        "train_mse": 9429.210256842483,
+        "train_r2": 0.9563363655115673,
+        "train_rmse": 97.10412069959999,
+        "val_mae": 16.882347258722007,
+        "val_mse": 4087.9143361285273,
+        "val_r2": 0.8629817919032956,
+        "val_rmse": 63.93679954555535
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.9929001331329346
+    },
+    "8d1a8a69b8d321c3": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          32
+        ],
+        "lr": 0.001,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "8d1a8a69b8d321c3",
+      "metrics": {
+        "final_train_loss": 0.36798505202430665,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 80.40093779540791,
+        "test_mse": 32999.06467061945,
+        "test_r2": -0.5360117882310749,
+        "test_rmse": 181.65644681821632,
+        "train_mae": 70.34813976868094,
+        "train_mse": 78812.17908085503,
+        "train_r2": 0.6350461929591438,
+        "train_rmse": 280.7350692037869,
+        "val_mae": 67.20294553724976,
+        "val_mse": 17092.470814602144,
+        "val_r2": 0.42709667317050914,
+        "val_rmse": 130.7381765767067
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.4169704914093018
+    },
+    "902aa8412ecfa98a": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          128,
+          64,
+          32
+        ],
+        "lr": 0.005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "902aa8412ecfa98a",
+      "metrics": {
+        "final_train_loss": 0.09725093316815618,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 57.902836345003514,
+        "test_mse": 52160.508353440084,
+        "test_r2": -1.4279220187214303,
+        "test_rmse": 228.38675170298316,
+        "train_mae": 55.42791054711187,
+        "train_mse": 23154.129309020813,
+        "train_r2": 0.8927806877237312,
+        "train_rmse": 152.16480969337428,
+        "val_mae": 44.12612002778032,
+        "val_mse": 5849.524072674915,
+        "val_r2": 0.803936374210936,
+        "val_rmse": 76.4821814063571
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.9867067337036133
+    },
+    "9daad30b99d11106": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          128,
+          64,
+          32
+        ],
+        "lr": 0.005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "9daad30b99d11106",
+      "metrics": {
+        "final_train_loss": 0.2141919216042416,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 54.266984413858324,
+        "test_mse": 62916.63285937117,
+        "test_r2": -1.9285887558456847,
+        "test_rmse": 250.83188166453476,
+        "train_mae": 43.488933223727834,
+        "train_mse": 71908.65669098865,
+        "train_r2": 0.6670141807442391,
+        "train_rmse": 268.1578950748768,
+        "val_mae": 27.431682359538986,
+        "val_mse": 8070.983361820878,
+        "val_r2": 0.7294777759794421,
+        "val_rmse": 89.83865182548588
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.4458446502685547
+    },
+    "aea23fd296237e7d": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 16,
+        "img_size": 32,
+        "lr": 0.001,
+        "weight_decay": 0.0
+      },
+      "job_id": "aea23fd296237e7d",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 0.0031541420435844685,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7822384428223844,
+        "test_balanced_acc": 0.42705871139127743,
+        "test_confusion": [
+          [
+            3,
+            179,
+            3,
+            73,
+            1
+          ],
+          [
+            16,
+            2308,
+            91,
+            129,
+            22
+          ],
+          [
+            0,
+            21,
+            19,
+            1,
+            0
+          ],
+          [
+            33,
+            228,
+            23,
+            884,
+            24
+          ],
+          [
+            3,
+            21,
+            2,
+            25,
+            1
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0116,
+            0.6911,
+            0.0116,
+            0.2819,
+            0.0039
+          ],
+          [
+            0.0062,
+            0.8995,
+            0.0355,
+            0.0503,
+            0.0086
+          ],
+          [
+            0.0,
+            0.5122,
+            0.4634,
+            0.0244,
+            0.0
+          ],
+          [
+            0.0277,
+            0.1913,
+            0.0193,
+            0.7416,
+            0.0201
+          ],
+          [
+            0.0577,
+            0.4038,
+            0.0385,
+            0.4808,
+            0.0192
+          ]
+        ],
+        "train_acc": 0.9991229352433855,
+        "val_acc": 0.7020920502092051,
+        "val_balanced_acc": 0.4262329932028239,
+        "val_confusion": [
+          [
+            9,
+            15,
+            1,
+            12,
+            3
+          ],
+          [
+            26,
+            858,
+            38,
+            114,
+            5
+          ],
+          [
+            2,
+            31,
+            28,
+            15,
+            0
+          ],
+          [
+            88,
+            191,
+            66,
+            780,
+            38
+          ],
+          [
+            0,
+            43,
+            5,
+            19,
+            3
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.225,
+            0.375,
+            0.025,
+            0.3,
+            0.075
+          ],
+          [
+            0.025,
+            0.8242,
+            0.0365,
+            0.1095,
+            0.0048
+          ],
+          [
+            0.0263,
+            0.4079,
+            0.3684,
+            0.1974,
+            0.0
+          ],
+          [
+            0.0757,
+            0.1642,
+            0.0567,
+            0.6707,
+            0.0327
+          ],
+          [
+            0.0,
+            0.6143,
+            0.0714,
+            0.2714,
+            0.0429
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 96.59091687202454
+    },
+    "b23d5eb519641a31": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 30,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          128,
+          64,
+          32
+        ],
+        "lr": 0.001,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "b23d5eb519641a31",
+      "metrics": {
+        "final_train_loss": 0.10383323854307262,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 19.781314123845338,
+        "test_mse": 5835.062287592266,
+        "test_r2": 0.7283945909295964,
+        "test_rmse": 76.38757940655186,
+        "train_mae": 21.214340838302686,
+        "train_mse": 11198.756160525549,
+        "train_r2": 0.9481421686017198,
+        "train_rmse": 105.82417569027197,
+        "val_mae": 16.15410004125997,
+        "val_mse": 3923.773221066772,
+        "val_r2": 0.8684834535359746,
+        "val_rmse": 62.64002890378302
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.4867949485778809
+    },
+    "b78c9fd4eae893e3": {
+      "config": {
+        "alpha": 1.0,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "variant": "ridge"
+      },
+      "job_id": "b78c9fd4eae893e3",
+      "metrics": {
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 98.50582122797621,
+        "test_mse": 25747.83324983449,
+        "test_r2": -0.19848776890837216,
+        "test_rmse": 160.46131387295347,
+        "train_mae": 125.10484442479908,
+        "train_mse": 185533.54152702913,
+        "train_r2": 0.14085395044596083,
+        "train_rmse": 430.7360462360088,
+        "val_mae": 98.25086632735116,
+        "val_mse": 35085.655987034894,
+        "val_r2": -0.17599668631847298,
+        "val_rmse": 187.31165470155585
+      },
+      "model": "linear",
+      "seed": 42,
+      "train_seconds": 0.027441024780273438
+    },
+    "c8855a8dca1c2df4": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          64,
+          32
+        ],
+        "lr": 0.005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "c8855a8dca1c2df4",
+      "metrics": {
+        "final_train_loss": 0.06010151711688127,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 30.976017486128043,
+        "test_mse": 43907.67038019649,
+        "test_r2": -1.0437760879263185,
+        "test_rmse": 209.54157196173864,
+        "train_mae": 20.202510391071602,
+        "train_mse": 15344.190258804909,
+        "train_r2": 0.9289459990039738,
+        "train_rmse": 123.87166850739078,
+        "val_mae": 17.375215845325204,
+        "val_mse": 4522.109398676531,
+        "val_r2": 0.8484284953948598,
+        "val_rmse": 67.2466311325447
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.033787727355957
+    },
+    "e1829d32adea5b2b": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          128,
+          64,
+          32
+        ],
+        "lr": 0.0005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "e1829d32adea5b2b",
+      "metrics": {
+        "final_train_loss": 0.034576784728550095,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 18.551635774597266,
+        "test_mse": 4955.5383753174565,
+        "test_r2": 0.7693339057486628,
+        "test_rmse": 70.39558491352605,
+        "train_mae": 17.865790851481147,
+        "train_mse": 10938.971862741526,
+        "train_r2": 0.9493451459789657,
+        "train_rmse": 104.58953992986835,
+        "val_mae": 15.67196905439239,
+        "val_mse": 3452.692347846127,
+        "val_r2": 0.8842730840932658,
+        "val_rmse": 58.759614939566504
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 2.7823803424835205
+    },
+    "e1f1ebbafc20278d": {
+      "config": {
+        "batch_size": 64,
+        "checkpoint_every": 1,
+        "class_weight": "balanced",
+        "conv_layers": 2,
+        "epochs": 72,
+        "filters": 8,
+        "img_size": 32,
+        "lr": 0.003,
+        "weight_decay": 0.0
+      },
+      "job_id": "e1f1ebbafc20278d",
+      "metrics": {
+        "classes": [
+          "moto",
+          "carro",
+          "autobus",
+          "peaton",
+          "bicicleta"
+        ],
+        "final_train_loss": 0.0018506007852513893,
+        "n_test": 4110,
+        "n_train": 6841,
+        "n_val": 2390,
+        "test_acc": 0.7622871046228711,
+        "test_balanced_acc": 0.3856997579849627,
+        "test_confusion": [
+          [
+            4,
+            152,
+            8,
+            92,
+            3
+          ],
+          [
+            5,
+            2214,
+            92,
+            220,
+            35
+          ],
+          [
+            0,
+            27,
+            12,
+            2,
+            0
+          ],
+          [
+            25,
+            206,
+            23,
+            903,
+            35
+          ],
+          [
+            2,
+            29,
+            2,
+            19,
+            0
+          ]
+        ],
+        "test_confusion_norm": [
+          [
+            0.0154,
+            0.5869,
+            0.0309,
+            0.3552,
+            0.0116
+          ],
+          [
+            0.0019,
+            0.8628,
+            0.0359,
+            0.0857,
+            0.0136
+          ],
+          [
+            0.0,
+            0.6585,
+            0.2927,
+            0.0488,
+            0.0
+          ],
+          [
+            0.021,
+            0.1728,
+            0.0193,
+            0.7576,
+            0.0294
+          ],
+          [
+            0.0385,
+            0.5577,
+            0.0385,
+            0.3654,
+            0.0
+          ]
+        ],
+        "train_acc": 0.9998538225405642,
+        "val_acc": 0.6861924686192469,
+        "val_balanced_acc": 0.38508035972288035,
+        "val_confusion": [
+          [
+            5,
+            24,
+            0,
+            11,
+            0
+          ],
+          [
+            35,
+            842,
+            29,
+            131,
+            4
+          ],
+          [
+            2,
+            28,
+            23,
+            23,
+            0
+          ],
+          [
+            83,
+            237,
+            52,
+            768,
+            23
+          ],
+          [
+            1,
+            25,
+            4,
+            38,
+            2
+          ]
+        ],
+        "val_confusion_norm": [
+          [
+            0.125,
+            0.6,
+            0.0,
+            0.275,
+            0.0
+          ],
+          [
+            0.0336,
+            0.8088,
+            0.0279,
+            0.1258,
+            0.0038
+          ],
+          [
+            0.0263,
+            0.3684,
+            0.3026,
+            0.3026,
+            0.0
+          ],
+          [
+            0.0714,
+            0.2038,
+            0.0447,
+            0.6604,
+            0.0198
+          ],
+          [
+            0.0143,
+            0.3571,
+            0.0571,
+            0.5429,
+            0.0286
+          ]
+        ]
+      },
+      "model": "cnn",
+      "seed": 42,
+      "train_seconds": 86.65734052658081
+    },
+    "fdf7952ac2cb9969": {
+      "config": {
+        "batch_size": 256,
+        "checkpoint_every": 5,
+        "epochs": 60,
+        "features": [
+          "distance",
+          "width",
+          "length",
+          "height",
+          "visibility",
+          "category"
+        ],
+        "hidden": [
+          32
+        ],
+        "lr": 0.0005,
+        "normalize": true,
+        "target": "num_lidar_pts",
+        "target_transform": "none",
+        "weight_decay": 0.0
+      },
+      "job_id": "fdf7952ac2cb9969",
+      "metrics": {
+        "final_train_loss": 0.5213457409055349,
+        "n_test": 4514,
+        "n_train": 11532,
+        "n_val": 2492,
+        "test_mae": 70.16718172617193,
+        "test_mse": 21101.378617330145,
+        "test_r2": 0.01779136385631963,
+        "test_rmse": 145.26313578237992,
+        "train_mae": 74.63219319651202,
+        "train_mse": 111739.0955865255,
+        "train_r2": 0.48257225209103805,
+        "train_rmse": 334.2739828142859,
+        "val_mae": 63.169686193689095,
+        "val_mse": 16479.556720650908,
+        "val_r2": 0.4476402521120255,
+        "val_rmse": 128.37272576622695
+      },
+      "model": "mlp",
+      "seed": 42,
+      "train_seconds": 1.41949462890625
+    }
+  },
+  "distributed": {
+    "1": {
+      "total": {
+        "mean": 1752.893874804179,
+        "std": 16.01343364545536,
+        "min": 1734.7504460811615,
+        "max": 1765.054610490799,
+        "runs": [
+          1734.7504460811615,
+          1758.8765678405762,
+          1765.054610490799
+        ]
+      },
+      "startup": {
+        "mean": 9.759955724080404,
+        "std": 0.32057985869873923,
+        "min": 9.562825202941895,
+        "max": 10.129862308502197,
+        "runs": [
+          10.129862308502197,
+          9.562825202941895,
+          9.58717966079712
+        ]
+      },
+      "failed_jobs": 0,
+      "reassignments": 0,
+      "metrics_check": {
+        "linear": {
+          "jobs": 8,
+          "ok": 8,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        },
+        "mlp": {
+          "jobs": 18,
+          "ok": 18,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        },
+        "cnn": {
+          "jobs": 8,
+          "ok": 8,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        }
+      },
+      "per_model_train_seconds": {
+        "cnn": 215.04685181379318,
+        "linear": 0.0824759304523468,
+        "mlp": 11.89091592364841
+      },
+      "jobs_per_worker": {
+        "451a5ea4d01e": 34
+      },
+      "reduction_pct": -3.4604072324295734,
+      "speedup": 0.966553319042563
+    },
+    "2": {
+      "total": {
+        "mean": 1098.4034661451976,
+        "std": 2.180898073142715,
+        "min": 1096.6447911262512,
+        "max": 1100.8437690734863,
+        "runs": [
+          1097.721838235855,
+          1096.6447911262512,
+          1100.8437690734863
+        ]
+      },
+      "startup": {
+        "mean": 9.84278392791748,
+        "std": 0.00566787447016593,
+        "min": 9.83682107925415,
+        "max": 9.848101615905762,
+        "runs": [
+          9.84342908859253,
+          9.83682107925415,
+          9.848101615905762
+        ]
+      },
+      "failed_jobs": 0,
+      "reassignments": 0,
+      "metrics_check": {
+        "linear": {
+          "jobs": 8,
+          "ok": 8,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        },
+        "mlp": {
+          "jobs": 18,
+          "ok": 18,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        },
+        "cnn": {
+          "jobs": 8,
+          "ok": 8,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        }
+      },
+      "per_model_train_seconds": {
+        "cnn": 269.1366568803787,
+        "linear": 0.08707717061042786,
+        "mlp": 13.197786450386047
+      },
+      "jobs_per_worker": {
+        "15f910325316": 13,
+        "82707b8a6db2": 21
+      },
+      "reduction_pct": 35.16933823184844,
+      "speedup": 1.542480012892998
+    },
+    "4": {
+      "total": {
+        "mean": 885.6671059926351,
+        "std": 15.082151235227904,
+        "min": 868.2518427371979,
+        "max": 894.4270844459534,
+        "runs": [
+          894.322390794754,
+          868.2518427371979,
+          894.4270844459534
+        ]
+      },
+      "startup": {
+        "mean": 10.81111454963684,
+        "std": 0.013929831195303565,
+        "min": 10.795389413833618,
+        "max": 10.821906328201294,
+        "runs": [
+          10.821906328201294,
+          10.81604790687561,
+          10.795389413833618
+        ]
+      },
+      "failed_jobs": 0,
+      "reassignments": 0,
+      "metrics_check": {
+        "linear": {
+          "jobs": 8,
+          "ok": 8,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        },
+        "mlp": {
+          "jobs": 18,
+          "ok": 18,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        },
+        "cnn": {
+          "jobs": 8,
+          "ok": 8,
+          "max_abs_diff": 0.0,
+          "missing": 0
+        }
+      },
+      "per_model_train_seconds": {
+        "cnn": 422.39547738432884,
+        "linear": 0.12258750200271606,
+        "mlp": 16.921030534638298
+      },
+      "jobs_per_worker": {
+        "31edea5b9c84": 11,
+        "66eccd1c7c10": 8,
+        "75efe7482dab": 9,
+        "d536612b9549": 6
+      },
+      "reduction_pct": 47.7255977812109,
+      "speedup": 1.9129821816318502
+    }
+  }
+}
